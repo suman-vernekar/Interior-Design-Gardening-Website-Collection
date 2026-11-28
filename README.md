@@ -102,3 +102,4 @@ The repository is organized as follows:
 👏 These websites were created as part of a mini project combining interior design and gardening information.
 🔧 Both projects utilize HTML, CSS, JavaScript, and PHP for full functionality.
 📷 Images and resources may be from various sources for demonstration purposes.
+"# Interior" 
